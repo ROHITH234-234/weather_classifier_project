@@ -1,0 +1,7 @@
+Temperature,Humidity,WindSpeed,Condition
+30,70,10,Sunny
+25,90,5,Rainy
+28,80,7,Cloudy
+32,60,12,Sunny
+22,95,4,Rainy
+26,85,6,Cloudy
